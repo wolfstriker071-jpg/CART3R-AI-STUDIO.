@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div>
+    <p class="eyebrow">YOUR PRIVATE CREATIVE WORKSPACE</p>
+    <h1>Imagine it.<br><span>Make it.</span></h1>
+    <p class="muted">Create original, non-explicit artwork and cinematic concepts using your own AI server.</p>
+  </div>
+  <div class="hero-orb" aria-hidden="true"><div></div></div>
+</section>
+
+<section class="studio-grid">
+  <div class="panel composer">
+    <div class="panel-heading">
+      <div><p class="eyebrow">GENERATION LAB</p><h2>Create something</h2></div>
+      <span class="live-dot">LOCAL AI</span>
+    </div>
+    <label for="kind">Creation type</label>
+    <select id="kind">
+      <option value="image">AI image</option>
+      <option value="video">AI video</option>
+    </select>
+    <label for="prompt">Describe your idea</label>
+    <textarea id="prompt" rows="6" maxlength="1200" placeholder="A cinematic fantasy city at sunrise, intricate architecture, warm golden light, highly detailed digital illustration..."></textarea>
+    <p class="hint">Use original characters and non-explicit themes. Do not include private or identifying information.</p>
+    <button class="button button-primary full" id="generate">GENERATE <span>✦</span></button>
+    <p id="status" class="status" role="status">Ready when you are.</p>
+  </div>
+
+  <aside class="panel tips">
+    <p class="eyebrow">PROMPT STARTERS</p>
+    <h2>Try a direction</h2>
+    <button class="prompt-pick" data-prompt="A futuristic greenhouse floating above the clouds, cinematic lighting, intricate details, concept art">01 <span>Cloud greenhouse</span> ↗</button>
+    <button class="prompt-pick" data-prompt="A friendly original robot explorer in a colorful alien garden, whimsical 3D illustration">02 <span>Robot explorer</span> ↗</button>
+    <button class="prompt-pick" data-prompt="An elegant fantasy castle beside a moonlit lake, painterly atmosphere, rich blue and silver tones">03 <span>Moonlit castle</span> ↗</button>
+    <div class="safety-note"><b>Creative safety</b><br>Generation is intended for non-explicit artwork. Requests for sexual content or sexualized minors are not supported.</div>
+  </aside>
+</section>
+
+<section class="panel results">
+  <div class="panel-heading"><div><p class="eyebrow">YOUR OUTPUT</p><h2>Generation result</h2></div><span class="result-icon">▧</span></div>
+  <div id="output" class="output empty">Your generated image or video will appear here.</div>
+</section>
+<script src="{{ url_for('static', filename='studio.js') }}" defer></script>
+{% endblock %}
