@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Sign in · CART3R AI STUDIO{% endblock %}
+{% block content %}
+<section class="login-card">
+  <p class="eyebrow">PRIVATE INSTANCE</p>
+  <h1>Welcome <span>back.</span></h1>
+  <p class="muted">Sign in to open your private creative studio.</p>
+  <form method="post" class="stack">
+    <label for="username">Username<input id="username" name="username" autocomplete="username" required autofocus></label>
+    <label for="password">Password<input id="password" type="password" name="password" autocomplete="current-password" required></label>
+    <button class="button button-primary" type="submit">ENTER STUDIO <span>→</span></button>
+  </form>
+</section>
+{% endblock %}
