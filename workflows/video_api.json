@@ -1,0 +1,3 @@
+{
+  "_README": "Replace this sample with a ComfyUI API-format video workflow compatible with your installed video nodes. Set VIDEO_PROMPT_NODE to the node containing inputs.text. The workflow must produce output videos/gifs in ComfyUI history."
+}
