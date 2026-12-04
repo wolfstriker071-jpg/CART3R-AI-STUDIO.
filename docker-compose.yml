@@ -1,0 +1,18 @@
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - comfyui
+  comfyui:
+    image: ghcr.io/ai-dock/comfyui:latest
+    ports:
+      - "127.0.0.1:8188:8188"
+    volumes:
+      - ./comfyui-models:/opt/ComfyUI/models
+      - ./comfyui-output:/opt/ComfyUI/output
